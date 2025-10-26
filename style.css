@@ -1,0 +1,33 @@
+body {
+    margin: 0;
+}
+
+.header {
+    background-color: red;
+    height: 80px;
+    text-align: center;
+    color: white;
+    width: 980px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.main {
+    background-color: blue;
+    height: 500px;
+    text-align: center;
+    color: white;
+    width: 980px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.footer {
+    background-color: black;
+    height: 80px;
+    text-align: center;
+    color: white;
+    width: 980px;
+    margin-left: auto;
+    margin-right: auto;
+}
